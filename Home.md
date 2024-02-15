@@ -137,3 +137,29 @@ from datasets import load_dataset
 dataset = load_dataset("philschmid/guanaco-sharegpt-style", split = "train")
 dataset = dataset.map(formatting_prompts_func, batched = True,)
 ```
+
+You can also make your own custom chat templates! For example our internal chat template we use is below. You must pass in a `tuple` of `(custom_template, eos_token)` where the `eos_token` must be used inside the template.
+```python
+unsloth_template = \
+    "{{ bos_token }}"\
+    "{{ 'You are a helpful assistant to the user\n' }}"\
+    "{% endif %}"\
+    "{% for message in messages %}"\
+        "{% if message['role'] == 'user' %}"\
+            "{{ '>>> User: ' + message['content'] + '\n' }}"\
+        "{% elif message['role'] == 'assistant' %}"\
+            "{{ '>>> Assistant: ' + message['content'] + eos_token + '\n' }}"\
+        "{% endif %}"\
+    "{% endfor %}"\
+    "{% if add_generation_prompt %}"\
+        "{{ '>>> Assistant: ' }}"\
+    "{% endif %}"
+unsloth_eos_token = "eos_token"
+
+tokenizer = get_chat_template(
+    tokenizer,
+    chat_template = (unsloth_template, unsloth_eos_token,), # You must provide a template and EOS token
+    mapping = {"role" : "from", "content" : "value", "user" : "human", "assistant" : "gpt"}, # ShareGPT style
+    map_eos_token = True, # Maps <|im_end|> to </s> instead
+)
+```
