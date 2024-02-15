@@ -101,3 +101,39 @@ ALLOWED_QUANTS = \
     "q3_k_xs" : "3-bit extra small quantization",
 }
 ```
+
+### Chat Templates
+Assuming your dataset is a list of list of dictionaries like the below:
+```python
+[
+    [{'from': 'human', 'value': 'Hi there!'},
+     {'from': 'gpt', 'value': 'Hi how can I help?'},
+     {'from': 'human', 'value': 'What is 2+2?'}],
+    [{'from': 'human', 'value': 'What's your name?'},
+     {'from': 'gpt', 'value': 'I'm Daniel!'},
+     {'from': 'human', 'value': 'Ok! Nice!'},
+     {'from': 'gpt', 'value': 'What can I do for you?'},
+     {'from': 'human', 'value': 'Oh nothing :)'},],
+]
+```
+You can use our `get_chat_template` to format it. Select `chat_template` to be any of `zephyr, chatml, mistral, llama, alpaca, vicuna, vicuna_old, unsloth`, and use `mapping` to map the dictionary values `from`, `value` etc. `map_eos_token` allows you to map `<|im_end|>` to EOS without any training.
+```python
+from unsloth.chat_templates import get_chat_template
+
+tokenizer = get_chat_template(
+    tokenizer,
+    chat_template = "chatml", # Supports zephyr, chatml, mistral, llama, alpaca, vicuna, vicuna_old, unsloth
+    mapping = {"role" : "from", "content" : "value", "user" : "human", "assistant" : "gpt"}, # ShareGPT style
+    map_eos_token = True, # Maps <|im_end|> to </s> instead
+)
+
+def formatting_prompts_func(examples):
+    convos = examples["conversations"]
+    texts = [tokenizer.apply_chat_template(convo, tokenize = False, add_generation_prompt = False) for convo in convos]
+    return { "text" : texts, }
+pass
+
+from datasets import load_dataset
+dataset = load_dataset("philschmid/guanaco-sharegpt-style", split = "train")
+dataset = dataset.map(formatting_prompts_func, batched = True,)
+```
