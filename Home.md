@@ -166,3 +166,12 @@ tokenizer = get_chat_template(
     map_eos_token = True, # Maps <|im_end|> to </s> instead
 )
 ```
+
+### NotImplementedError: A UTF-8 locale is required. Got ANSI
+See https://github.com/googlecolab/colabtools/issues/3409
+
+In a new cell, run the below:
+```python
+import locale
+locale.getpreferredencoding = lambda: "UTF-8"
+```
