@@ -15,6 +15,19 @@ trainer = Trainer(...)
 trainer.train()
 ```
 
+### Finetuning the `lm_head` and `embed_tokens` matrices:
+Don't forget to resize your embedding matrices if you added new tokens!
+```python
+model = FastLanguageModel.get_peft_model(
+    model,
+    r = 16,
+    target_modules = ["q_proj", "k_proj", "v_proj", "o_proj",
+                      "gate_proj", "up_proj", "down_proj",],
+    lora_alpha = 16,
+    modules_to_save = ["lm_head", "embed_tokens",],
+)
+```
+
 ### Finetuning from your last checkpoint
 You must edit the `Trainer` first to add `save_strategy` and `save_steps`. Below saves a checkpoint every 50 steps to the folder `outputs`.
 ```python
