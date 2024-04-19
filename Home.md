@@ -1,5 +1,6 @@
 ### Updating Unsloth without dependency updates
 Use `pip install --upgrade --force-reinstall --no-cache-dir git+https://github.com/unslothai/unsloth.git`
+If that does not work, `pip uninstall unsloth -y` then install it.
 
 ### Loading LoRA adapters for continued finetuning
 If you saved a LoRA adapter through Unsloth, you can also continue training using your LoRA weights. The optimizer state will be reset as well. To load even optimizer states to continue finetuning, see the next section.
@@ -67,6 +68,9 @@ Or just use our builtin function to do that:
 model.save_pretrained_merged("model", tokenizer, save_method = "lora",)
 model.push_to_hub_merged("hf/model", tokenizer, save_method = "lora", token = "")
 ```
+
+### Saving to `safetensors`, not `bin` format in Colab
+We save to `.bin` in Colab so it's like 4x faster, but set `safe_serialization = None` to force saving to `.safetensors`. So `model.save_pretrained(..., safe_serialization = None)` or `model.push_to_hub(..., safe_serialization = None)`
 
 ### Saving to GGUF
 
