@@ -236,7 +236,7 @@ import locale
 locale.getpreferredencoding = lambda: "UTF-8"
 ```
 
-## Unsloth FastLanguageModel to Ollama
+# Ollama Guide - Unsloth FastLanguageModel
 
 This guide provides information on how to set the fine-tuned model we trained using unsloth from a Google Colab training notebook and call the model locally via the Ollama cli.
 
