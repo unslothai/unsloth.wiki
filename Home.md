@@ -235,6 +235,10 @@ In a new cell, run the below:
 import locale
 locale.getpreferredencoding = lambda: "UTF-8"
 ```
+# Use Unsloth LoRA Adapter with Ollama
+Read this [3 step guide](https://sarinsuriyakoon.medium.com/unsloth-lora-with-ollama-lightweight-solution-to-full-cycle-llm-development-edadb6d9e0f0), which details how to use LLama.Cpp to convert Unsloth Lora Adapter to GGML(.bin) and use it in Ollama: https://medium.com/p/edadb6d9e0f0
+
+This article was written by [Sarin Suriyakoon](https://sarinsuriyakoon.medium.com/).
 
 # Ollama Guide - Unsloth FastLanguageModel
 
