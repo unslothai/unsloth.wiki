@@ -151,6 +151,11 @@ python llama.cpp/convert-hf-to-gguf.py FOLDER --outfile OUTPUT --outtype f16
 ```
 Or follow the steps at https://rentry.org/llama-cpp-conversions#merging-loras-into-a-model using the model name "merged_model" to merge to GGUF.
 
+### Saving to GGUF / vLLM 16bit crashes
+You can try reducing the maximum GPU usage during saving by changing `maximum_memory_usage`.
+
+The default is `model.save_pretrained(..., maximum_memory_usage = 0.75)`. Reduce it to say 0.5 to use 50% of GPU peak memory or lower. This can reduce OOM crashes during saving.
+
 ### Evaluation Loop - also OOM or crashing.
 Set the trainer settings for evaluation to:
 ```python
