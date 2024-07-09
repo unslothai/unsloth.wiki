@@ -1,3 +1,5 @@
+# 📚 You can view our Documentation [here!](https://docs.unsloth.ai/)
+
 ### Updating Unsloth without dependency updates
 ```
 pip uninstall unsloth -y
