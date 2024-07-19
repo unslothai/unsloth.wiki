@@ -1,4 +1,4 @@
-# 📚 You can view our Documentation [here!](https://docs.unsloth.ai/)
+## 📚 _You can view our Documentation [here!](https://docs.unsloth.ai/)_ 📚
 
 ### Updating Unsloth without dependency updates
 ```
