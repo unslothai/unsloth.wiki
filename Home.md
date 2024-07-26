@@ -3,7 +3,7 @@
 ### Updating Unsloth without dependency updates
 ```
 pip uninstall unsloth -y
-pip install --upgrade --force-reinstall --no-cache-dir git+https://github.com/unslothai/unsloth.git
+pip install --upgrade --force-reinstall --no-cache-dir transformers git+https://github.com/unslothai/unsloth.git
 ```
 
 ### Loading LoRA adapters for continued finetuning
