@@ -597,7 +597,7 @@ PARAMETER stop </s>
 `ollama run my-model "<s>\nQ: \nWhat is the capital of France?\nA:\n"`
 
 
-## NVIDIA Pascal Support
+# NVIDIA Pascal Support
 
 Support for NVIDIA Pascal family of cards, specifically the P40 and P100.
 
