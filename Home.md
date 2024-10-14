@@ -6,7 +6,7 @@ pip uninstall unsloth -y
 pip install --upgrade --no-cache-dir "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
 ```
 
-### We are Hiring!
+### ⭐ We are Hiring!
 We have a few generously paid internships (SF or remote) at Unsloth! If you're interested in Triton kernels, maths algorithms, training and finetuning LLMs - join us! If you can solve 3+ complex Github issues, and triage some unsolved simple issues, message me on Discord @startsupernova or email me!
 
 ### Loading LoRA adapters for continued finetuning
