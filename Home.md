@@ -7,7 +7,7 @@ pip install --upgrade --no-cache-dir "unsloth[colab-new] @ git+https://github.co
 ```
 
 ### ⭐ We are Hiring!
-We have a few generously paid internships (SF or remote) at Unsloth! If you're interested in Triton kernels, maths algorithms, training and finetuning LLMs - join us! If you can solve 3+ complex Github issues, and triage some unsolved simple issues, message me on Discord @startsupernova or email me!
+We have a few generously paid internships (SF or remote) at Unsloth! If you're interested in Triton kernels, maths algorithms, training and finetuning LLMs - join us! If you can solve 3+ complex Github issues, and triage some unsolved simple issues, message me on Discord @starsupernova or email me!
 
 ### Loading LoRA adapters for continued finetuning
 If you saved a LoRA adapter through Unsloth, you can also continue training using your LoRA weights. The optimizer state will be reset as well. To load even optimizer states to continue finetuning, see the next section.
