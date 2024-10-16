@@ -7,7 +7,7 @@ pip install --upgrade --no-cache-dir "unsloth[colab-new] @ git+https://github.co
 ```
 
 ### ⭐ We are Hiring!
-We have a few paid ($100K-$120K USD pa) internships (SF or remote) at Unsloth! If you're interested in Triton kernels, maths algorithms, training and finetuning LLMs - join us! If you can solve 3+ complex Github issues correctly with tests, and triage some unsolved simple issues, message me on Discord @starsupernova or email me!
+We have a few paid internships / work experience / part time roles (SF or remote) at Unsloth! If you're interested in Triton kernels, maths algorithms, training and finetuning LLMs - join us! If you can solve 3+ complex Github issues correctly with tests, and triage some unsolved simple issues, message me on Discord @starsupernova or email me!
 
 Another option is to add 1 new feature that is highly requested for eg:
 1. Somewhat optimized MLX Apple Silicon finetuning support
