@@ -185,7 +185,7 @@ SFTTrainer(
         fp16_full_eval = True,
         per_device_eval_batch_size = 2,
         eval_accumulation_steps = 4,
-        evaluation_strategy = "steps",
+        eval_strategy = "steps",
         eval_steps = 1,
     ),
     train_dataset = train_dataset,
