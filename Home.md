@@ -1010,5 +1010,6 @@ We value engineers who are proactive, independent and who ship features and idea
   * Add TPU & AMD support into Unsloth. TPU - Colab & Kaggle notebooks. AMD - Runpod equivalent.
   * Use torch AO and add MXFP4 support in preparation for Blackwell.
   * Add optimized Deepseek finetuning support.
+  * Add full finetuning / pretraining support in Unsloth - Triton kernels.
 
 For for details, email me, or ask me questions on Discord!
