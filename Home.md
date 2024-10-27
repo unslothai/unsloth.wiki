@@ -177,9 +177,11 @@ You can try reducing the maximum GPU usage during saving by changing `maximum_me
 
 The default is `model.save_pretrained(..., maximum_memory_usage = 0.75)`. Reduce it to say 0.5 to use 50% of GPU peak memory or lower. This can reduce OOM crashes during saving.
 
-### Evaluation Loop - also OOM or crashing.
+### Evaluation Loop - also fixes OOM or crashing.
+First split your training dataset into a train and test split.
 Set the trainer settings for evaluation to:
 ```python
+new_dataset = dataset.train_test_split(test_size = 0.01)
 SFTTrainer(
     args = TrainingArguments(
         fp16_full_eval = True,
@@ -188,8 +190,8 @@ SFTTrainer(
         eval_strategy = "steps",
         eval_steps = 1,
     ),
-    train_dataset = train_dataset,
-    eval_dataset = eval_dataset,
+    train_dataset = new_dataset["train"],
+    eval_dataset = new_dataset["test"],
 ```
 This will cause no OOMs and make it somewhat faster with no upcasting to float32.
 
