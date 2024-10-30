@@ -1019,7 +1019,7 @@ We value engineers who are proactive, independent and who ship features and idea
   * Add fully optimized Deepseek finetuning support.
   * Add full finetuning / pretraining support in Unsloth - Triton kernels.
 
-** For for details, email me, or ask me questions on Discord! For more information about us, see our: **
+**For for details, email me, or ask me questions on Discord! For more information about us, see our:**
 1. CUDA / GPU Mode lecture Talk. [Youtube link](https://www.youtube.com/watch?v=hfb_AIhDYnA)
 2. Low Level Technicals of LLMs. [Youtube link](https://www.youtube.com/watch?v=pRM_P6UfdIc)
 3. Fixing bugs in Llama, Mistral, Gemma. [Youtube link](https://www.youtube.com/watch?v=TKmfBnW0mQA)
