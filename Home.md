@@ -998,11 +998,14 @@ services:
 ```
 
 ### -We are hiring
-[Updated 29th October 2024] Want to work on cool Triton kernels, optimizations and maths algorithms to make LLMs and AI more accessible? Come join us! We currently have over [2.5 million](https://huggingface.co/unsloth) monthly Hugging Face model downloads and collaborate with Meta, Google, Hugging Face on open models. We fixed dozens of bugs in [Gemma](https://x.com/danielhanchen/status/1765446273661075609), Llama, Mistral, helped fix a [gradient accumulation bug](https://x.com/danielhanchen/status/1846235913443262891), showed how [gradient checkpointing](https://unsloth.ai/blog/long-context) can be improved to reduce VRAM and more!
 
-We value engineers who are proactive, independent and who ship features and ideas quickly - if stuff breaks, that's fine with us!
+***
 
-**On our criteria for being accepted as an intern / full time engineer**
+[Updated 29th October 2024] Want to work on cool Triton kernels, optimizations and maths algorithms to make LLMs and AI more accessible? Come join us! We currently have over [2.5 million](https://huggingface.co/unsloth) monthly Hugging Face model downloads and collaborate with Meta, Google, Hugging Face on open models. We fixed dozens of bugs in [Gemma](https://x.com/danielhanchen/status/1765446273661075609), [Llama & Phi](https://unsloth.ai/blog/phi3), [Mistral](https://unsloth.ai/blog/mistral-nemo), helped fix a [gradient accumulation bug](https://x.com/danielhanchen/status/1846235913443262891), showed how [gradient checkpointing](https://unsloth.ai/blog/long-context) can be improved to reduce VRAM and more!
+
+We value engineers who are proactive, independent and who ship features and ideas quickly - if stuff breaks, that's fine with us! Internships are 3 monthly renewable roles ($100K - $120K USD pa) SF focused or remote. Full time roles ($150K - $250K USD pa with equity) SF only. We're [Y Combinator S24](https://www.ycombinator.com/companies/unsloth-ai) alumni & [Github Accelerator](https://github.com/accelerator) alumni!
+
+**!! On our criteria for being accepted as an intern / full time engineer !!**
 
 1. Debug, solve urgent issues / bugs and make 3 PRs for interns / 6 PRs for a full time engineer
 2. **OR** Create a high quality PR on 1 item below (only 1 needed):
@@ -1016,9 +1019,12 @@ We value engineers who are proactive, independent and who ship features and idea
   * Add fully optimized Deepseek finetuning support.
   * Add full finetuning / pretraining support in Unsloth - Triton kernels.
 
-For for details, email me, or ask me questions on Discord! For more information about us, see our:
+** For funding information
+
+** For for details, email me, or ask me questions on Discord! For more information about us, see our: **
 1. CUDA / GPU Mode lecture Talk. [Youtube link](https://www.youtube.com/watch?v=hfb_AIhDYnA)
 2. Low Level Technicals of LLMs. [Youtube link](https://www.youtube.com/watch?v=pRM_P6UfdIc)
 3. Fixing bugs in Llama, Mistral, Gemma. [Youtube link](https://www.youtube.com/watch?v=TKmfBnW0mQA)
 4. PyTorch Conference Mini Talk. [Youtube link](https://www.youtube.com/watch?v=hfb_AIhDYnA)
 5. PyTorch Engineers Meeting Talk. [Youtube link](https://www.youtube.com/watch?v=MQwryfkydc0)
+6. Hugging Face Collab Blog. [Blog link](https://huggingface.co/blog/unsloth-trl)
