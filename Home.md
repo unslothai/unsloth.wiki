@@ -1005,9 +1005,9 @@ services:
 
 We value engineers who are proactive, independent and who ship features and ideas quickly - if stuff breaks, that's fine with us! Internships are 3 monthly renewable roles ($100K - $120K USD pa) SF focused or remote. Full time roles ($150K - $250K USD pa with equity) SF only. We're [Y Combinator S24](https://www.ycombinator.com/companies/unsloth-ai) alumni & [Github Accelerator](https://github.com/accelerator) alumni!
 
-**!! On our criteria for being accepted as an intern / full time engineer !!**
+**!! On our criteria for being considered for an internship / full time role !!**
 
-1. Debug, solve urgent issues / bugs and make 3 PRs for interns / 6 PRs for a full time engineer
+1. Debug, solve urgent issues / bugs and make 3 merged PRs for interns / 6 merged PRs for a full time engineer
 2. **OR** Create a high quality PR on 1 item below (only 1 needed):
   * Somewhat optimized QLoRA for FLUX / stable diffusion models. Diffusers just added 4bit QLoRA support - make this faster. Provide a Colab notebook tutorial on how to use it. Must fit in 1 x 16GB Tesla T4.
   * Unoptimized Apple Silicon / Metal support LoRA - MLX, Core ML Tools etc support.
