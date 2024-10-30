@@ -1012,13 +1012,13 @@ We value engineers who are proactive, independent and who ship features and idea
   * Somewhat optimized QLoRA for FLUX / stable diffusion models. Diffusers just added 4bit QLoRA support - make this faster. Provide a Colab notebook tutorial on how to use it. Must fit in 1 x 16GB Tesla T4.
   * Unoptimized Apple Silicon / Metal support LoRA - MLX, Core ML Tools etc support.
   * Utilities to export Unsloth finetunes to vLLM, SGLang & Ollama - LoRA adapters only. Provide a standalone serving interface to vLLM, SGLang
-  * Add float8 + QLoRA support via Torch AO into Unsloth. Show training losses match. Reproducible Colab with L4 GPU. Do not use use `torch.compile`.
+  * Add float8 + QLoRA support via Torch AO into Unsloth. 
   * Bitsandbytes 4bit QLoRA dequant Triton kernel - must be faster than CUDA version.
-  * Add TPU & AMD support into Unsloth. TPU - Colab & Kaggle notebooks. AMD - Runpod equivalent.
-  * Use torch AO and add MXFP4 support in preparation for Blackwell.
-  * Add fully optimized Deepseek finetuning support.
-  * Add full finetuning / pretraining support in Unsloth - Triton kernels.
-  * FSDPv2 + QLoRA (maybe via Torch AO) + `torch.compile`.
+  * Add TPU (maybe JAX?) & AMD support into Unsloth. TPU - Colab & Kaggle notebooks. AMD - Runpod equivalent.
+  * Use torch AO and add MXFP4 support in preparation for Blackwell. Show experiments on loss curves matching.
+  * Add fully optimized Deepseek finetuning support - investigate [Scatter MoE](https://github.com/shawntan/scattermoe) - confirm loss curves match.
+  * Add full finetuning / pretraining support in Unsloth - Triton kernels for all.
+  * FSDPv2 + QLoRA (maybe via Torch AO) + `torch.compile`. Investigate PyTorch native Pipeline, Sequence & Tensor parallelism.
 
 **For for details, email me, or ask me questions on Discord! For more information about us, see our:**
 1. CUDA / GPU Mode lecture Talk. [Youtube link](https://www.youtube.com/watch?v=hfb_AIhDYnA)
