@@ -4,6 +4,8 @@
 ```
 pip uninstall unsloth -y
 pip install --upgrade --no-cache-dir --no-deps git+https://github.com/unslothai/unsloth.git
+pip uninstall unsloth_zoo -y
+pip install --upgrade --no-cache-dir --no-deps git+https://github.com/unslothai/unsloth-zoo.git
 ```
 
 ### Loading LoRA adapters for continued finetuning
