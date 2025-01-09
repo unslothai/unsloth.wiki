@@ -1,4 +1,6 @@
-## 📚 _You can view our Documentation [here!](https://docs.unsloth.ai/)_ 📚
+## View our Docs:
+
+<a href="https://docs.unsloth.ai"><img src="https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png" height="48"></a>
 
 ### Updating Unsloth without dependency updates
 ```
