@@ -1,4 +1,4 @@
-## View our Docs:
+## View our Docs: https://docs.unsloth.ai/
 
 <a href="https://docs.unsloth.ai"><img src="https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png" height="48"></a>
 
